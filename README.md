@@ -15,9 +15,9 @@ In 2026 I started building software of my own with coding agents, mostly for har
 
 **[DockSentry](https://github.com/tonysina/dock-sentry)** is a Mac menu bar app, written in Swift. DisplayLink Manager normally runs all the time, even with no dock attached. DockSentry starts it when you plug the dock in and quits it when you unplug.
 
-**[InterLeaf](https://github.com/tonysina/interleaf)** turns a pocket e-reader, the Xteink X3, into a writing device. I built it on the open source CrossInk firmware, then added Bluetooth keyboard notes and reading progress that syncs through KOReader.
+**[InterLeaf](https://github.com/tonysina/interleaf)** is my own reading firmware for the Xteink X3, a pocket e-reader. I started from the open source CrossInk, cut it down to that one device, and made each button do the same job on every screen. If I've read further on another device, the book can jump to that spot when the X3 wakes, using KOReader sync. I can also pair a Bluetooth keyboard and write notes on it.
 
-**[Xteink Experiments](https://github.com/tonysina/xteink-xperiments)** compares two Wi-Fi stacks on the X3, which could get an IP address but couldn't serve a page. One reported no acknowledgment on 50–70% of its transmissions. The other completed 1,005, all acknowledged. I kept Rust for the application and changed the radio.
+**[Xteink Experiments](https://github.com/tonysina/xteink-xperiments)** is new firmware for the same device, for uses other than reading. So far it's the groundwork. I tried three foundations on the X3, one in C and two in Rust, and chose Rust on Espressif's own framework. It runs Wi-Fi, Bluetooth, a web server and the display together with more than 50 KB of memory free.
 
 ## Merged into other people's projects
 
