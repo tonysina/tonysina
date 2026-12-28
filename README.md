@@ -1,6 +1,6 @@
 # Tony Sina
 
-**Solutions engineer and technical product marketer in New York**
+**Solutions engineer and technical product marketer**
 
 At BlueDolphin, I've run discovery, demos, and proofs of concept on prospects' own data. At PeerNova, I ran the training and wrote the sample scripts and plain-English docs that got more clients using the API. Before that, I spent 15 years in financial services, settling trades, running operations teams and managing IT projects.
 
