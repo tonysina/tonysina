@@ -2,9 +2,9 @@
 
 **Solutions engineer and technical product marketer in New York**
 
-People understand a product once they've tried it themselves. I run discovery, build demos, and explain technical products to the people who'll use them and the people who'll pay for them. I moved into software in 2022, after 15 years settling trades, running operations teams and managing IT projects in financial services.
+At BlueDolphin, I've run discovery, demos, and proofs of concept on prospects' own data. At PeerNova, I ran the training and wrote the sample scripts and plain-English docs that got more clients using the API. Before that, I spent 15 years in financial services, settling trades, running operations teams and managing IT projects.
 
-I've always had ideas for how software could work better. In 2026 I started building them with coding agents, mostly for hardware I use every day.
+In 2026 I started building software of my own with coding agents, mostly for hardware I use every day.
 
 ## Presales and product marketing
 
