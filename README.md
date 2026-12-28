@@ -17,7 +17,7 @@ In 2026 I started building software of my own with coding agents, mostly for har
 
 **[InterLeaf](https://github.com/tonysina/interleaf)** is firmware for the Xteink X3, a pocket e-reader. I used to switch between two firmwares on mine, one for reading and one for writing. InterLeaf does both: it opens a book where I stopped on another device, and takes notes from a Bluetooth keyboard. It's built on the open source CrossInk, with a note editor ported from MicroSlate.
 
-**[Xteink Experiments](https://github.com/tonysina/xteink-xperiments)** is new firmware for using the same device as something other than a reader. The first idea I plan to build is a console that shows what a coding agent wants to do and lets me approve or deny it with a button. So far I've built the base in Rust: the X3 can show images sent over Wi-Fi, show text sent over Bluetooth, and act as a Bluetooth keyboard for a Mac.
+**[Xteink Experiments](https://github.com/tonysina/xteink-xperiments)** is firmware for using the same device as something other than a reader. It shows images sent over Wi-Fi and text sent over Bluetooth, and works as a Bluetooth keyboard for a Mac. Next is a console for approving or denying a coding agent's requests with a button. It's written in Rust.
 
 ## Merged into other people's projects
 
